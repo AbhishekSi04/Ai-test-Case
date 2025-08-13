@@ -1,0 +1,39 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+.pnp.cjs
+
+# Environment variables
+# Ignore all .env files, but not the example files
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.production
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build output
+/dist
+/build
+/out
+
+# Coverage directory
+/coverage
+
+# IDE config
+.vscode/
+.vs/
+
+# macOS specific
+.DS_Store
